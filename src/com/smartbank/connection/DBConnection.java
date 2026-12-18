@@ -7,7 +7,7 @@ public class DBConnection {
 	static String driver = "oracle.jdbc.OracleDriver";
 	static String dbUrl = "jdbc:oracle:thin:@localhost:1521:FREE";
 	static String dbUname = "ghost";
-	static String dbPwd = "luffy";
+	static String dbPwd = "your_password";
 
 	public Connection getCon() {
 
