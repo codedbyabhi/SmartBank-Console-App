@@ -9,7 +9,7 @@ public class Main {
 		Scanner sc = new Scanner(System.in);
 		Customer custobj =new Customer();
 		custobj.register(sc);
-		custobj.login(sc);
+		custobj.login(sc );
 		
 	}
 }
